@@ -1,0 +1,18 @@
+CC=gcc
+CFLAGS=-Wall -O2
+OBJ_DIR=objects
+BIN_DIR=bin
+EXEC=main
+
+all: $(EXEC)
+
+main: $(OBJ_DIR)/main.o $(OBJ_DIR)/swap.o
+	mkdir $(BIN_DIR)
+	$(CC) -o $(BIN_DIR)/$@ $^
+
+$(OBJ_DIR)/%.o: %.c
+	mkdir $(OBJ_DIR)
+	$(CC) $(CFLAGS) -c -o $@ $<
+
+clean:
+	rm -f $(BIN_DIR)/main $(OBJ_DIR)/*.o
