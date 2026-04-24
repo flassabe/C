@@ -21,4 +21,4 @@ Cette section du dépôt contient des ressources en C concernant les interaction
 	+ Par signaux (entre l'OS et le programme)
 		* avec **signal**, et avec **sigaction**
 		
-L'ensemble de ces notions et fonctions seront par exemple très utiles dans les ressources R2.04 et R3.05.
+L'ensemble de ces notions et fonctions seront par exemple très utiles dans les ressources R2.04 et R3.05 et R4.01 (les pointeurs qui existent aussi en C++).
